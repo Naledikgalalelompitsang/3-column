@@ -1,0 +1,87 @@
+
+
+body{
+    background-color: hsl(0, 0%, 95%);
+    Font-size: 15px;
+}
+
+
+
+button {
+    margin-top: auto;
+    background-color: white;
+    color: currentColor;
+    padding: 12px 24px;
+    text-decoration:none;
+    border-radius: 35px;
+    border: 5px;
+    font-size: 16px;
+    transition: 0'3s;
+    
+}
+button:hover{
+    background-color: #2980b9;
+}
+.skills-grid{
+    background-color: white;
+    padding:40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0,1);
+    color : white;
+    padding-bottom:8px;
+    max-width: 920px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    margin: 60px auto;
+    overflow: hidden;
+}
+
+
+.content-box p{
+    line-height:1.6;
+    margin-bottom: 20px;
+}
+.content-box ul{
+    margin-left: 20px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.skills-card1{
+    background-color:  hsl(31, 77%, 52%);
+    padding: 45px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.skills-card2{
+    background-color: hsl(184, 100%, 22%);
+    padding: 45px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.skills-card3{
+    background-color:  hsl(179, 100%, 13%);
+    padding: 45px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.name1{
+    color:  hsl(31, 77%, 52%);
+}
+.name2{
+    color: hsl(184, 100%, 22%);
+}
+.name3{
+   color:   hsl(179, 100%, 13%);
+}
+.kay{
+    color:white;
+}
